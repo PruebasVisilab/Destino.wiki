@@ -103,11 +103,16 @@ Este tercero párrado contiene una línea
 También se pueden añadir pies de notas[^1]  y continuar escribiendo el párrafo.  
 [^1]: Aquí está el pie de nota.   
   
-Para referenciar un vídeo (debe estar en formato .gif). Puede estar en el pc o la internet:  
-[![ScreenShot](http://img.youtube.com/vi/DrFAIzdlTH8/0.jpg)](https://www.youtube.com/watch?v=DrFAIzdlTH8)
+Para referenciar un vídeo (debe estar en formato .gif). Debe estar en el Repo:  
+![champions](https://github.com/PruebasVisilab/Destino/blob/master/img/futbol.gif) 
   
-Para referenciar una imagen. Puede estar en el pc o en internet:  
-![nala](http://images6.fanpop.com/image/photos/37800000/Piplupfan1-s-Fave-Picks-piplupfan1-37827496-1280-720.jpg)
+Para referenciar una imagen. Debe estar en Internet (puede estar dentro del Repo):  
+![nala](http://images6.fanpop.com/image/photos/37800000/Piplupfan1-s-Fave-Picks-piplupfan1-37827496-1280-720.jpg) 
+![repoImagen](https://github.com/PruebasVisilab/Destino/blob/master/img/LionKing.png)
+   
+Para añadir un enlace en una imagen:  
+[![ScreenShot](http://img.youtube.com/vi/DrFAIzdlTH8/0.jpg)](https://www.youtube.com/watch?v=DrFAIzdlTH8)  
   
-Para añadir cualquier fichero(pdf) como si fuera un adjunto:  
-[Tarjeta_programación_BASH_v1.1.pdf](/uploads/af4885e4de9d56351865f9a7709b07ed/Tarjeta_programación_BASH_v1.1.pdf)
+Para añadir cualquier fichero(pdf) como si fuera un adjunto (debe estar subido a internet):  
+[Tarjeta_programación_BASH_v1.1.pdf](http://www.sld.cu/galerias/pdf/sitios/bmn/aprenda_a_buscar_en_google_1.pdf)  
+  
